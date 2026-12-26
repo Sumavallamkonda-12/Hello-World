@@ -1,19 +1,14 @@
 import './ComponentA.css';
-function ComponentA() 
-{
-    function TestA()
-    {
-        alert("Hi from Component A !");
-    }
 
-    return(
-        <>
-            <div className="compA">
-                <h1>Hello from Component A!</h1>
-            </div>
-            <button onClick={TestA}>Click From A</button>
-        </>
-    );
+function CompA() {
+  return (
+    <>
+      <h1>Hello from Component A!</h1>
+      <button onClick={() => alert("Hi from Component A !")}>
+        Click From A
+      </button>
+    </>
+  );
 }
 
-export default ComponentA;
+export default CompA;
